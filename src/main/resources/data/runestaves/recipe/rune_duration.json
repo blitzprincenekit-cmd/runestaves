@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:cobbled_deepslate",
+    "X": "minecraft:clock"
+  },
+  "pattern": [
+    " D ",
+    "DXD",
+    " D "
+  ],
+  "result": {
+    "id": "runestaves:rune_duration"
+  }
+}

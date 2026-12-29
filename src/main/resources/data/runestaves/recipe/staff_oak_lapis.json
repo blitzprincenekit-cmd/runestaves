@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": "minecraft:lapis_block",
+    "W": "minecraft:oak_log"
+  },
+  "pattern": [
+    "H",
+    "W",
+    "W"
+  ],
+  "result": {
+    "id": "runestaves:staff",
+    "components": {
+      "runestaves:staff": {
+        "wood": "oak",
+        "school": "lapis"
+      },
+      "minecraft:custom_model_data": {
+        "strings": [
+          "oak",
+          "lapis"
+        ]
+      }
+    }
+  }
+}

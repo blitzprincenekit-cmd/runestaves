@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": "minecraft:emerald_block",
+    "W": "minecraft:dark_oak_log"
+  },
+  "pattern": [
+    "H",
+    "W",
+    "W"
+  ],
+  "result": {
+    "id": "runestaves:staff",
+    "components": {
+      "runestaves:staff": {
+        "wood": "dark_oak",
+        "school": "emerald"
+      },
+      "minecraft:custom_model_data": {
+        "strings": [
+          "dark_oak",
+          "emerald"
+        ]
+      }
+    }
+  }
+}

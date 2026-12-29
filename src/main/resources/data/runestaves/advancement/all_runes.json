@@ -1,0 +1,68 @@
+{
+  "parent": "minecraft:story/enchant_item",
+  "display": {
+    "icon": {
+      "id": "runestaves:rune_frost"
+    },
+    "title": {
+      "translate": "advancements.runestaves.all_runes"
+    },
+    "description": {
+      "translate": "advancements.runestaves.all_runes.desc"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "criteria": {
+    "breadth": {
+      "trigger": "minecraft:impossible"
+    },
+    "duration": {
+      "trigger": "minecraft:impossible"
+    },
+    "might": {
+      "trigger": "minecraft:impossible"
+    },
+    "delay": {
+      "trigger": "minecraft:impossible"
+    },
+    "reach": {
+      "trigger": "minecraft:impossible"
+    },
+    "thrift": {
+      "trigger": "minecraft:impossible"
+    },
+    "echo": {
+      "trigger": "minecraft:impossible"
+    },
+    "frost": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "breadth"
+    ],
+    [
+      "duration"
+    ],
+    [
+      "might"
+    ],
+    [
+      "delay"
+    ],
+    [
+      "reach"
+    ],
+    [
+      "thrift"
+    ],
+    [
+      "echo"
+    ],
+    [
+      "frost"
+    ]
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+          {
+            "when": "oak",
+            "model": {
+              "type": "minecraft:model",
+              "model": "runestaves:item/shaft_oak"
+            }
+          },
+          {
+            "when": "dark_oak",
+            "model": {
+              "type": "minecraft:model",
+              "model": "runestaves:item/shaft_dark_oak"
+            }
+          },
+          {
+            "when": "crimson",
+            "model": {
+              "type": "minecraft:model",
+              "model": "runestaves:item/shaft_crimson"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "runestaves:item/shaft_oak"
+        }
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 1,
+        "cases": [
+          {
+            "when": "amethyst",
+            "model": {
+              "type": "minecraft:model",
+              "model": "runestaves:item/head_amethyst"
+            }
+          },
+          {
+            "when": "lapis",
+            "model": {
+              "type": "minecraft:model",
+              "model": "runestaves:item/head_lapis"
+            }
+          },
+          {
+            "when": "emerald",
+            "model": {
+              "type": "minecraft:model",
+              "model": "runestaves:item/head_emerald"
+            }
+          },
+          {
+            "when": "netherite",
+            "model": {
+              "type": "minecraft:model",
+              "model": "runestaves:item/head_netherite"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "runestaves:item/head_amethyst"
+        }
+      }
+    ]
+  }
+}
