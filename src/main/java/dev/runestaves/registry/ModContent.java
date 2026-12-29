@@ -34,6 +34,7 @@ import net.minecraft.world.item.component.CustomModelData;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.nbt.NbtOps;
 
 public final class ModContent {
 	private ModContent() { }
@@ -42,7 +43,7 @@ public final class ModContent {
 			BuiltInRegistries.DATA_COMPONENT_TYPE, RuneStaves.id("staff"),
 			DataComponentType.<StaffData>builder()
 					.persistent(StaffData.CODEC)
-					.networkSynchronized(ByteBufCodecs.fromCodec(StaffData.CODEC))
+					.n.networkSynchronized(ByteBufCodecs.fromCodec(NbtOps.INSTANCE, StaffData.CODEC))
 					.build());
 
 	public static final AttachmentType<ManaState> MANA = AttachmentRegistry.create(
